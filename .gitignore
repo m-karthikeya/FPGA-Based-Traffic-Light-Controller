@@ -1,0 +1,11 @@
+# OS Generated Files
+.DS_Store
+Thumbs.db
+
+# Icarus Verilog Compiled Executables
+*.vvp
+simulation/
+
+# Simulation Waveform Data Dumps
+*.vcd
+waveforms/
